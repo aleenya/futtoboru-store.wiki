@@ -1,6 +1,6 @@
 # Tugas 2
 
-- Jelaskan bagaimana cara kamu mengimplementasikan checklist di atas secara step-by-step (bukan hanya sekadar mengikuti tutorial).
+## - Jelaskan bagaimana cara kamu mengimplementasikan checklist di atas secara step-by-step (bukan hanya sekadar mengikuti tutorial).
 
 1. Membuat proyek Django: install dependencies -> start proyek dengan perintah "startproject" -> setting environment variables -> jalankan server
 2. Membuat aplikasi: buat aplikasi dengan perintah "startapp" 
@@ -11,25 +11,25 @@
 7. Deployment ke PWS: pakai command git push pws master pada main directory
 
 
-- Buatlah bagan yang berisi request client ke web aplikasi berbasis Django beserta responnya dan jelaskan pada bagan tersebut kaitan antara urls.py, views.py, models.py, dan berkas html.
+## - Buatlah bagan yang berisi request client ke web aplikasi berbasis Django beserta responnya dan jelaskan pada bagan tersebut kaitan antara urls.py, views.py, models.py, dan berkas html.
 ![Bagan alur request-response Django](https://github.com/user-attachments/assets/02abde67-c4ba-4e36-bf22-9f020f0a8021)
 
 
-- Jelaskan peran settings.py dalam proyek Django!
+## - Jelaskan peran settings.py dalam proyek Django!
 
 Seperti "settings" pada umumnya, settings.py adalah pusat pengaturan dari proyek Django. Di sana disimpan konfigurasi seperti INSTALLED_APPS; database seperti nama user, password, dll; set environment seperti DEBUG = True; static files untuk CSS, JS, Images. Pada dasarnya file ini menjadi acuan utama yang menentukan bagaimana sebuah proyek Django dijalankan.
 
 
-- Bagaimana cara kerja migrasi database di Django?
+## - Bagaimana cara kerja migrasi database di Django?
 
 Konsep migrasi database pada Django sebenarnya mirip dengan git add commit push ke Github. Hal-hal yang di-update pada models.py harus dimigrasi agar database proyek mengikuti informasi terbaru dari kode.
 
 
-- Menurut Anda, dari semua framework yang ada, mengapa framework Django dijadikan permulaan pembelajaran pengembangan perangkat lunak?
+## - Menurut Anda, dari semua framework yang ada, mengapa framework Django dijadikan permulaan pembelajaran pengembangan perangkat lunak?
 
 Alasan utama framework Django dijadikan permulaan yang sudah jelas di mata saya adalah penggunaan bahasa Python yang memang cukup mudah dipahami. Selain itu, framework Django juga sudah sangat lengkap sehingga kita bisa lebih fokus di bagian MVT.
 
 
-- Apakah ada feedback untuk asisten dosen tutorial 1 yang telah kamu kerjakan sebelumnya?
+## - Apakah ada feedback untuk asisten dosen tutorial 1 yang telah kamu kerjakan sebelumnya?
 
 Sudah baik. Asdos komunikatif dan dokumen tutorial jelas.
